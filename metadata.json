@@ -1,0 +1,6 @@
+{
+  "name": "AutomataLab",
+  "description": "Interactive JFLAP-compatible Finite State Machine to Regular Expression converter using step-by-step state elimination, transition tables, and equivalence testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
